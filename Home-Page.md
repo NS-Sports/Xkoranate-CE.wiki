@@ -1,1 +1,1 @@
-xkoranate is a program capable of scorinating over 400 events. Xkoranate is a program based off of c++ and xml encodememt.
+xkoranate is a program that can be used to simulate results of a wide variety of individual and team sports, including Olympic sports. It is capable of scorinating events in one hundred disciplines of over sixty sports. Xkoranate is a program based off of c++ and xml encodememt.
