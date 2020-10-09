@@ -1,0 +1,7 @@
+The below are assorted tips for using xkoranate, compiled from comments by various members of the NS Sports community.
+
+==Scheduling==
+===Game order===
+The order of matches is fixed according to [http://bluebones.net/fixtures.php this generator], so by ordering teams accordingly when constructing groups, you can always produce a schedule of matches ahead of time. - ''Commerce Heights''
+===Rival teams===
+If you want to set two rival teams to not have to play both home or both away, then set the positions of the teams in the league as '''x''' and '''x+(n/2)''' where '''x''' is a number from '''1''' to '''n/2''' and '''n''' is the number of teams in the group. Note that this has only been tested for groups of even numbers. - ''Filindo''
